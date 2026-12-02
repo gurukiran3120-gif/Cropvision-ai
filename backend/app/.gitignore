@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+dist/
+
+# Database
+*.db
+*.sqlite3
+
+# Datasets and uploads
+uploads/
+dataset/
+backend/datasets/
+backend/uploads/
+
+# Model files
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log

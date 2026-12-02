@@ -1,0 +1,51 @@
+﻿**/venv/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.env
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/dist/
+**/uploads/
+**/datasets/
+**/dataset/
+*.db
+*.sqlite3
+*.pyc
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.h5
+*.onnx
+.vscode/
+.idea/
+*.log
+
+# Environment and secrets
+**/.env
+.env
+.env.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Datasets and uploads
+**/datasets/
+**/uploads/
+
+# Model binaries
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.h5
+*.onnx
