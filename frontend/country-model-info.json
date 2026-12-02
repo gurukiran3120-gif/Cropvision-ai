@@ -1,0 +1,29 @@
+$r = Invoke-RestMethod "http://127.0.0.1:8001/api/v1/yield/country-model-info"
+$r | ConvertTo-Json -Depth 10 | Set-Content .\country-model-info.json
+code .\country-model-info.json{
+    "status":  "success",
+    "model":  "RandomForestRegressor",
+    "training_records":  9555,
+    "countries":  174,
+    "training_year_start":  1962,
+    "training_year_end":  2024,
+    "features":  [
+                     "entity",
+                     "year",
+                     "previous_yield",
+                     "previous_3_avg"
+                 ],
+    "evaluation":  {
+                       "test_mae":  0.3614,
+                       "test_rmse":  0.5863,
+                       "test_r2":  0.9082,
+                       "baseline_mae":  0.3758,
+                       "baseline_rmse":  0.6337,
+                       "baseline_r2":  0.8927
+                   },
+    "evaluation_method":  "Chronological split, training through 2014 and testing from 2015 onwards",
+    "prediction_scope":  "Country-level wheat yield",
+    "forecast_type":  "One-step-ahead prediction using previous observed yield values",
+    "unit":  "tonnes_per_hectare",
+    "is_experimental":  true
+}
